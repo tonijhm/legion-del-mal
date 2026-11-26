@@ -5,7 +5,7 @@
 3. Brainiac
 4. Jok
 5. Harley Quinn
-
+6. Darkseid
 
 ## Notas
 
