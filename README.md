@@ -6,7 +6,7 @@
 ![Release](https://img.shields.io/github/v/release/tonijhm/legion-del-mal)
 ![Issues](https://img.shields.io/github/issues/tonijhm/legion-del-mal)
 ![Último commit](https://img.shields.io/github/last-commit/tonijhm/legion-del-mal)
-![Licencia](https://img.shields.io/github/license/tonijhm/legion-del-mal)
+![Licencia](https://img.shields.io/github/license/tonijhm/legion-del-mal?cacheSeconds=60)
 
 # 🦹‍♂️ La Legión del Mal
 
